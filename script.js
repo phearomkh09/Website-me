@@ -131,10 +131,10 @@ const songs=[
 ],
 
 [
-"3.បង់បោយ.mp3",
-"YOUNG GOAT - បង់បោយ",
-"Artist: Young Goat",
-"3.BorngBoay.jpg"
+"3.សំខាន់នៅពេលណា​.mp3",
+"Chen (Lead Singer) - សំខាន់នៅពេលណា",
+"Artist: Chen",
+"3.សំខាន់នៅពេលណា​.jpg"
 ],
 
 [
